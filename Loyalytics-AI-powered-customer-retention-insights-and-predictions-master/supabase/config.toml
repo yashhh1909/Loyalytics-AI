@@ -1,0 +1,10 @@
+project_id = "puzkczpcixpaxickfsvt"
+
+[functions.ml-prediction]
+verify_jwt = true
+
+[functions.ai-strategy-generator]
+verify_jwt = true
+
+[functions.realtime-tracker]
+verify_jwt = true
